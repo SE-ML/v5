@@ -61,7 +61,7 @@ Use deterministic code, such as rules, formulas, look-up tables, and constraint 
 </ul>
 <p>This separation makes each component independently testable and replaceable, reduces inference cost by avoiding unnecessary model calls, and makes the system’s behaviour easier to explain and audit.</p>
 <h3>Validate the Choice at Design Time</h3>
-<p>When selecting an ML model for a new capability, explicitly ask: “Could this requirement be met with a deterministic implementation?” If yes, prefer the deterministic approach. If ML is chosen, document the justification.</p><h2 id="read-more">Read more</h2><ul>
+<p>When selecting an ML model for a new capability, explicitly ask: “Could this requirement be met with a deterministic implementation?” If yes, prefer the deterministic approach. If ML is chosen, document the justification.</p><h2 id="related">Related practices</h2><ul class="rel"><li><a href="04-guardrails.html"><span class="c">Deployment</span><span class="t">Apply Layered Guardrails to ML System Behaviour</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="04-verification-layer.html"><span class="c">Deployment</span><span class="t">Use an Independent Verification Layer for ML Outputs</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="03-cont-int.html"><span class="c">Coding</span><span class="t">Use Continuous Integration</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="02-efficient-models.html"><span class="c">Training</span><span class="t">Use the Most Efficient Models and Optimise for Inference</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="06-inference-cost.html"><span class="c">Governance</span><span class="t">Track and Govern AI Inference Costs</span><span class="arr" aria-hidden="true">→</span></a></li></ul><h2 id="read-more">Read more</h2><ul>
 <li>
 <a href="https://doi.org/10.1145/3533378" rel="noopener">Machine Learning Operations: A Mapping Study</a>
 </li>
@@ -72,7 +72,7 @@ Use deterministic code, such as rules, formulas, look-up tables, and constraint 
   <section class="more-list" aria-labelledby="sib-h"><h2 id="sib-h">Coding practices <span>5 of 5</span></h2><ol class="sib"><li><a href="03-regr_test.html"><span class="n">26</span>Run Automated Regression Tests</a></li><li><a href="03-cont-int.html"><span class="n">27</span>Use Continuous Integration</a></li><li><a href="03-use_static_analysis.html"><span class="n">28</span>Use Static Analysis to Check Code Quality</a></li><li><a href="03-security.html"><span class="n">29</span>Assure Application Security</a></li><li aria-current="page"><a href="03-deterministic.html"><span class="n">30</span>Separate Deterministic and Probabilistic Concerns</a></li></ol></section>
 </article>
 </div>
-<nav class="crail" aria-label="Contents"><ol><li><a href="#motivation">Motivation</a></li><li><a href="#applicability">Applicability</a></li><li><a href="#description">Description</a></li><li><a href="#read-more">Read more</a></li></ol></nav>
+<nav class="crail" aria-label="Contents"><ol><li><a href="#motivation">Motivation</a></li><li><a href="#applicability">Applicability</a></li><li><a href="#description">Description</a></li><li><a href="#related">Related practices</a></li><li><a href="#read-more">Read more</a></li></ol></nav>
 </main>
 <footer class="foot">
   <div class="foot-in">

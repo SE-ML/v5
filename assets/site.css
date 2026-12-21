@@ -1021,3 +1021,17 @@ a.step:not(:first-child):hover { translate: 2px 0; }
   .split.three .entry, .split.three .entry + .entry { grid-template-columns: 1fr; gap: 10px; padding: 22px 0 24px; border-left: 0; }
   .split.three .entry + .entry { border-top: 1px solid var(--line); }
 }
+
+/* v6.45 practice pages: related practices (from the source) */
+.rel { list-style: none; margin: 8px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.rel li { border-bottom: 1px solid var(--line); }
+.rel a { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr) auto; gap: 16px; align-items: baseline; padding: 12px 0; text-decoration: none; color: var(--ink); }
+.rel .c { font: 400 .8rem/1.3 var(--sans); color: var(--muted); }
+.rel .t { font: 500 1rem/1.35 var(--sans); letter-spacing: -.01em; }
+.rel .arr { color: var(--accent); transition: transform .3s var(--ease); }
+.rel a:hover .t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.rel a:hover .arr, .rel a:focus-visible .arr { transform: translateX(4px); }
+@media (max-width: 600px) { .rel a { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; } .rel .c { grid-column: 1 / -1; } }
+.read ul.rel, .prose ul.rel { padding-left: 0; margin-left: 0; }
+.read .rel li, .prose .rel li { margin: 0; padding: 0; list-style: none; }
+.read .rel li::before, .prose .rel li::before { content: none; }
